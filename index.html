@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="40" height="40">
+          <path fill="#1877F2" d="M36 18C36 8.059 27.941 0 18 0S0 8.059 0 18c0 8.984 6.584 16.425 15.188 17.779V23.203h-4.57V18h4.57v-3.961c0-4.511 2.688-7.004 6.797-7.004 1.969 0 4.028.351 4.028.351v4.43h-2.269c-2.236 0-2.933 1.388-2.933 2.812V18h4.994l-.799 5.203h-4.195v12.576C29.416 34.425 36 26.984 36 18z"/>
+          <path fill="#fff" d="M25.006 23.203l.799-5.203h-4.994v-3.372c0-1.424.697-2.812 2.933-2.812h2.269V7.386s-2.059-.351-4.028-.351c-4.109 0-6.797 2.493-6.797 7.004V18h-4.57v5.203h4.57v12.576a18.1 18.1 0 0 0 5.624 0V23.203h4.194z"/>
+        </svg>
+      </a>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" placeholder="Rechercher sur Facebook" />
+      </div>
+    </div>
+
+    <div class="nav-center">
+      <a href="#" class="nav-icon active" title="Accueil">
+        <i class="fa-solid fa-house"></i>
+        <span class="nav-tooltip">Accueil</span>
+      </a>
+      <a href="#" class="nav-icon" title="Amis">
+        <i class="fa-solid fa-user-group"></i>
+        <span class="nav-tooltip">Amis</span>
+      </a>
+      <a href="#" class="nav-icon" title="Vidéos">
+        <i class="fa-solid fa-clapperboard"></i>
+        <span class="nav-tooltip">Vidéos</span>
+      </a>
+      <a href="#" class="nav-icon" title="Boutique">
+        <i class="fa-solid fa-store"></i>
+        <span class="nav-tooltip">Boutique</span>
+      </a>
+    </div>
+
+    <div class="nav-right">
+      <a href="#" class="nav-btn-round" title="Menu">
+        <i class="fa-solid fa-grip"></i>
+      </a>
+      <a href="#" class="nav-btn-round notif-btn" title="Messagerie">
+        <i class="fa-brands fa-facebook-messenger"></i>
+      </a>
+      <a href="#" class="nav-btn-round notif-btn" title="Notifications">
+        <i class="fa-solid fa-bell"></i>
+        <span class="badge">3</span>
+      </a>
+      <div class="user-avatar" title="Profil">
+        <img src="https://i.pravatar.cc/150?img=12" alt="Profil" />
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN LAYOUT ===== -->
+  <main class="layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar sidebar-left">
+      <div class="profile-link">
+        <img src="https://i.pravatar.cc/150?img=12" alt="Avatar" class="sidebar-avatar" />
+        <span>Scolaire</span>
+      </div>
+
+      <nav class="side-nav">
+        <a href="#" class="side-nav-item">
+          <span class="side-icon"><i class="fa-solid fa-user-group"></i></span>
+          <span>Amis</span>
+        </a>
+        <a href="#" class="side-nav-item">
+          <span class="side-icon"><i class="fa-solid fa-bookmark"></i></span>
+          <span>Éléments enregistrés</span>
+        </a>
+        <a href="#" class="side-nav-item">
+          <span class="side-icon" style="background:#ff4f78;"><i class="fa-brands fa-youtube"></i></span>
+          <span>Réels</span>
+        </a>
+        <a href="#" class="side-nav-item">
+          <span class="side-icon" style="background:#2d8eff;"><i class="fa-solid fa-store"></i></span>
+          <span>Marketplace</span>
+        </a>
+        <a href="#" class="side-nav-item">
+          <span class="side-icon" style="background:#46c472;"><i class="fa-solid fa-people-group"></i></span>
+          <span>Groupes</span>
+        </a>
+        <button class="show-more" id="showMoreBtn">
+          <span class="side-icon ghost"><i class="fa-solid fa-chevron-down"></i></span>
+          <span>Afficher plus</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-shortcuts">
+        <div class="sidebar-section-title">Vos raccourcis</div>
+        <a href="#" class="shortcut-item">
+          <img src="https://i.pravatar.cc/150?img=33" alt="" />
+          <span>WormsZone.io - Slither Snake</span>
+        </a>
+        <a href="#" class="shortcut-item">
+          <img src="https://i.pravatar.cc/150?img=44" alt="" />
+          <span>الطلبة التوانسة TN</span>
+        </a>
+        <a href="#" class="shortcut-item">
+          <img src="https://i.pravatar.cc/150?img=55" alt="" />
+          <span>للكراء في قابس (منازل - سيارات)</span>
+        </a>
+        <a href="#" class="shortcut-item">
+          <img src="https://i.pravatar.cc/150?img=66" alt="" />
+          <span>8 Ball Pool</span>
+        </a>
+      </div>
+
+      <p class="sidebar-footer">Confidentialité · Conditions · Publicités · Choix publicitaires · Cookies · © Facebook 2026</p>
+    </aside>
+
+    <!-- FEED -->
+    <section class="feed">
+
+      <!-- Create Post -->
+      <div class="create-post card">
+        <div class="create-post-top">
+          <img src="https://i.pravatar.cc/150?img=12" alt="Avatar" class="create-avatar" />
+          <div class="create-input" id="openModal">
+            <span>Quoi de neuf, Scolaire ?</span>
+          </div>
+        </div>
+        <hr />
+        <div class="create-post-actions">
+          <button class="create-action"><i class="fa-solid fa-video" style="color:#f02849;"></i> Vidéo en direct</button>
+          <button class="create-action"><i class="fa-regular fa-image" style="color:#45bd62;"></i> Photo/vidéo</button>
+          <button class="create-action"><i class="fa-regular fa-face-smile" style="color:#f7b928;"></i> Activité/humeur</button>
+        </div>
+      </div>
+
+      <!-- Stories -->
+      <div class="stories-row card">
+        <div class="story story-create">
+          <img src="https://i.pravatar.cc/150?img=12" alt="" />
+          <div class="story-create-btn">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <div class="story-label">Créer une story</div>
+        </div>
+        <div class="story">
+          <img src="https://i.pravatar.cc/150?img=22" alt="" />
+          <div class="story-label">Amira B.</div>
+        </div>
+        <div class="story">
+          <img src="https://i.pravatar.cc/150?img=33" alt="" />
+          <div class="story-label">Karim S.</div>
+        </div>
+        <div class="story">
+          <img src="https://i.pravatar.cc/150?img=44" alt="" />
+          <div class="story-label">Leila M.</div>
+        </div>
+        <div class="story">
+          <img src="https://i.pravatar.cc/150?img=55" alt="" />
+          <div class="story-label">Fares T.</div>
+        </div>
+      </div>
+
+      <!-- Post 1 — Netcup Ad (mirror of screenshot) -->
+      <article class="post card">
+        <div class="post-header">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Netcup-logo.svg/320px-Netcup-logo.svg.png" alt="netcup" class="post-avatar" style="border-radius:8px; background:#0a2342; padding:4px;" />
+          <div class="post-meta">
+            <span class="post-author">NETCUP.COM</span>
+            <span class="post-sub">Sponsorisé · <i class="fa-solid fa-earth-europe"></i></span>
+          </div>
+          <button class="post-menu"><i class="fa-solid fa-ellipsis"></i></button>
+        </div>
+        <div class="post-ad-label">Domains · Quick &amp; easy registration</div>
+        <div class="post-image-wrap">
+          <div class="netcup-ad">
+            <div class="nc-bg"></div>
+            <div class="nc-content">
+              <h2 class="nc-title">Domains</h2>
+              <p class="nc-sub">Choose from 500+ domains</p>
+              <div class="nc-globe">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <div class="nc-badge">
+                <span class="nc-tld">.com</span>
+                <span class="nc-domain-label">domain from</span>
+                <span class="nc-price">1.<sup>16</sup></span>
+                <span class="nc-pm">€/pm</span>
+              </div>
+              <div class="nc-tld-big">.com</div>
+              <span class="nc-logo">netcup°</span>
+            </div>
+          </div>
+        </div>
+        <div class="post-ad-cta">
+          <div>
+            <div class="cta-domain">NETCUP.COM</div>
+            <div class="cta-title">Domains</div>
+            <div class="cta-desc">Quick &amp; easy registration</div>
+          </div>
+          <button class="cta-btn">En savoir plus</button>
+        </div>
+        <div class="post-stats">
+          <span class="reaction-icons">
+            <span class="ri ri-like">👍</span>
+            <span class="ri ri-heart">❤️</span>
+            <span class="ri ri-haha">😆</span>
+          </span>
+          <span>182</span>
+          <span class="ml-auto">101 commentaires · 5,1k partages</span>
+        </div>
+        <hr />
+        <div class="post-actions">
+          <button class="post-action" id="likeBtn1"><i class="fa-regular fa-thumbs-up"></i> J'aime</button>
+          <button class="post-action"><i class="fa-regular fa-comment"></i> Commenter</button>
+          <button class="post-action"><i class="fa-solid fa-share"></i> Partager</button>
+        </div>
+      </article>
+
+      <!-- Post 2 — regular post -->
+      <article class="post card">
+        <div class="post-header">
+          <img src="https://i.pravatar.cc/150?img=22" alt="Amira" class="post-avatar" />
+          <div class="post-meta">
+            <span class="post-author">Amira Benali</span>
+            <span class="post-sub">Il y a 2 h · <i class="fa-solid fa-earth-europe"></i></span>
+          </div>
+          <button class="post-menu"><i class="fa-solid fa-ellipsis"></i></button>
+        </div>
+        <p class="post-text">Journée magnifique à Sidi Bou Saïd 🌊☀️ La vue est toujours aussi époustouflante !</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sidi_Bou_Said_view.jpg/1280px-Sidi_Bou_Said_view.jpg" alt="Sidi Bou Said" class="post-image" onerror="this.src='https://picsum.photos/seed/sidibousaid/700/400'" />
+        <div class="post-stats">
+          <span class="reaction-icons">
+            <span class="ri ri-like">👍</span><span class="ri ri-heart">❤️</span>
+          </span>
+          <span>347</span>
+          <span class="ml-auto">58 commentaires · 12 partages</span>
+        </div>
+        <hr />
+        <div class="post-actions">
+          <button class="post-action" id="likeBtn2"><i class="fa-regular fa-thumbs-up"></i> J'aime</button>
+          <button class="post-action"><i class="fa-regular fa-comment"></i> Commenter</button>
+          <button class="post-action"><i class="fa-solid fa-share"></i> Partager</button>
+        </div>
+        <!-- Comment box -->
+        <div class="comment-box">
+          <img src="https://i.pravatar.cc/150?img=12" alt="" />
+          <div class="comment-input-wrap">
+            <input type="text" placeholder="Écrire un commentaire…" />
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 3 — ElevenLabs ad (from screenshot left panel) -->
+      <article class="post card">
+        <div class="post-header">
+          <img src="https://i.pravatar.cc/150?img=70" alt="ElevenLabs" class="post-avatar" style="border-radius:8px;" />
+          <div class="post-meta">
+            <span class="post-author">ElevenLabs API</span>
+            <span class="post-sub">Sponsorisé · <i class="fa-solid fa-earth-europe"></i></span>
+          </div>
+          <button class="post-menu"><i class="fa-solid fa-ellipsis"></i></button>
+        </div>
+        <p class="post-text"><strong>Conçue pour l'audio réel et imparfait.</strong><br/>De la voix IA en direct en quelques lignes de code.</p>
+        <div class="audio-wave-preview">
+          <div class="audio-label">API de Transcription (STT) · elevenlabs.io</div>
+          <div class="wave-bars">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="audio-btn-row">
+            <button class="audio-play"><i class="fa-solid fa-play"></i></button>
+            <div class="audio-time">0:04 / 0:28</div>
+          </div>
+        </div>
+        <div class="post-ad-cta">
+          <div>
+            <div class="cta-domain">ELEVENLABS.IO</div>
+            <div class="cta-title">API de Transcription (STT) - ElevenLabs</div>
+            <div class="cta-desc">Transformez la parole en texte précis en temps réel.</div>
+          </div>
+          <button class="cta-btn">En savoir plus</button>
+        </div>
+        <div class="post-stats">
+          <span class="reaction-icons"><span class="ri ri-like">👍</span></span>
+          <span>94</span>
+          <span class="ml-auto">22 commentaires</span>
+        </div>
+        <hr />
+        <div class="post-actions">
+          <button class="post-action" id="likeBtn3"><i class="fa-regular fa-thumbs-up"></i> J'aime</button>
+          <button class="post-action"><i class="fa-regular fa-comment"></i> Commenter</button>
+          <button class="post-action"><i class="fa-solid fa-share"></i> Partager</button>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="sidebar sidebar-right">
+      <div class="right-section-title">Contacts</div>
+      <div class="contacts-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-video"></i>
+        <i class="fa-solid fa-ellipsis"></i>
+      </div>
+      <ul class="contacts-list">
+        <li><img src="https://i.pravatar.cc/150?img=22" alt=""/> <span>Amira Benali</span> <span class="online-dot"></span></li>
+        <li><img src="https://i.pravatar.cc/150?img=33" alt=""/> <span>Karim Slim</span> <span class="online-dot"></span></li>
+        <li><img src="https://i.pravatar.cc/150?img=44" alt=""/> <span>Leila Mansour</span></li>
+        <li><img src="https://i.pravatar.cc/150?img=55" alt=""/> <span>Fares Triki</span> <span class="online-dot"></span></li>
+        <li><img src="https://i.pravatar.cc/150?img=60" alt=""/> <span>Youssef Haddad</span></li>
+        <li><img src="https://i.pravatar.cc/150?img=65" alt=""/> <span>Mariem Chaabane</span> <span class="online-dot"></span></li>
+      </ul>
+
+      <div class="right-section-title" style="margin-top:24px;">Événements à venir</div>
+      <div class="event-card">
+        <i class="fa-solid fa-calendar-day event-icon"></i>
+        <div>
+          <div class="event-title">Pas d'événements à venir pour l'instant.</div>
+          <a href="#" class="event-link">Trouver des événements</a>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- ===== POST MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal card">
+      <div class="modal-header">
+        <h3>Créer une publication</h3>
+        <button class="modal-close" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <hr />
+      <div class="modal-user">
+        <img src="https://i.pravatar.cc/150?img=12" alt="" />
+        <div>
+          <div class="modal-name">Scolaire</div>
+          <div class="modal-privacy"><i class="fa-solid fa-earth-europe"></i> Public <i class="fa-solid fa-caret-down"></i></div>
+        </div>
+      </div>
+      <textarea class="modal-textarea" placeholder="Quoi de neuf, Scolaire ?"></textarea>
+      <div class="modal-add-row">
+        <span>Ajouter à votre publication</span>
+        <div class="modal-add-icons">
+          <i class="fa-regular fa-image" style="color:#45bd62;"></i>
+          <i class="fa-solid fa-user-tag" style="color:#1877f2;"></i>
+          <i class="fa-solid fa-face-smile" style="color:#f7b928;"></i>
+          <i class="fa-solid fa-location-dot" style="color:#f02849;"></i>
+        </div>
+      </div>
+      <button class="modal-publish">Publier</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
